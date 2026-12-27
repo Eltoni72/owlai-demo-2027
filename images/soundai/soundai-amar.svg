@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1296" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="0.8" y2="0">
+      <stop offset="0" stop-color="#2a060a"/>
+      <stop offset="0.5" stop-color="#7a1a1a"/>
+      <stop offset="1" stop-color="#d94a52"/>
+    </linearGradient>
+    <radialGradient id="l" cx="0.75" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#ffe0d2" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffe0d2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1296" fill="url(#g)"/>
+  <rect width="800" height="1296" fill="url(#l)"/>
+  <g font-family="'Instrument Serif', Georgia, serif" font-style="italic" fill="#fff0ea">
+    <text x="60" y="1200" font-size="128" font-weight="400">Amar</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#fff0ea" opacity="0.55">
+    <text x="60" y="110" font-size="18" letter-spacing="3">SOUNDAI · ESTACIÓN</text>
+  </g>
+</svg>

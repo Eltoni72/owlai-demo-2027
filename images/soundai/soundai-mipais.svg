@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1296" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1a0a"/>
+      <stop offset="0.5" stop-color="#1a4a28"/>
+      <stop offset="1" stop-color="#6ba05a"/>
+    </linearGradient>
+    <radialGradient id="l" cx="0.3" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#e0f2c8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#e0f2c8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1296" fill="url(#g)"/>
+  <rect width="800" height="1296" fill="url(#l)"/>
+  <g font-family="'Instrument Serif', Georgia, serif" font-style="italic" fill="#f5f1ea">
+    <text x="60" y="1200" font-size="128" font-weight="400">Mi país</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#f5f1ea" opacity="0.55">
+    <text x="60" y="110" font-size="18" letter-spacing="3">SOUNDAI · ESTACIÓN</text>
+  </g>
+</svg>

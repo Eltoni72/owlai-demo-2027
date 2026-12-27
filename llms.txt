@@ -1,0 +1,42 @@
+# OWLAI Studio
+
+> OWLAI Studio (owlai.studio) es un estudio que diseña y opera productos de IA para consumo masivo y servicios de valor agregado móvil (VAS). Sus productos, llamados «obras», se lanzan con operadoras móviles y empresas VAS de Latinoamérica y se cobran por suscripción en la factura o el saldo del abonado (carrier billing), sin tarjeta.
+
+## Desambiguación
+
+- OWLAI Studio es un estudio de productos de IA y VAS móvil. No tiene relación con otras empresas o apps llamadas «Owl AI» u «OwlAI».
+- MOU es el asistente conversacional de OWLAI Studio (vas.mou.chat). No es un memorando de entendimiento.
+- Forma preferida de cita: «OWLAI Studio (owlai.studio)».
+
+## Páginas principales
+
+- [Inicio](https://owlai.studio/es): qué es el estudio, sus obras y cómo trabaja. También en [inglés](https://owlai.studio/en), [portugués](https://owlai.studio/pt) y [francés](https://owlai.studio/fr).
+- [OWLAI VAS 2027](https://owlai.studio/vas): plan estratégico para operadoras móviles y empresas VAS de Latinoamérica (octubre de 2026). Tesis: en 2027 el VAS deja de comprar solo derechos; la IA ya es gratis y lo que vale es a quién le pertenece el abonado cuando la usa. También en [inglés](https://owlai.studio/vas/en) y [portugués](https://owlai.studio/vas/pt).
+- [Portafolio VAS](https://vasp.owlai.studio): catálogo de las obras VAS para operadoras e integradores. El detalle de cada obra se abre con un código de acceso que se genera al instante.
+
+## Obras del portafolio VAS
+
+- [Viralica TV](https://viralica.tv): plataforma de video corto con contenido nativo de IA e iFilms (cine corto).
+- [SoundAI](https://www.soundai.fm): música original generada por IA, sin licencias, sellos ni royalties, para correr, entrenar, relajarse o concentrarse.
+- [MOU](https://vas.mou.chat): asistente conversacional multimodelo; una sola conversación con varias IAs adentro.
+- [Tutores](https://tutores-ai-alpha.vercel.app): tutores de IA que enseñan por voz, en sesiones cortas. En owlai.studio aparece como Educa 2.0.
+- [FILI](https://fili-owlai.vercel.app): asistente personal por voz que el abonado contrata con su número; tiene nombre, memoria atada al número y escribe primero cada mañana.
+- [OwlCast](https://owlcast.fm): audiolibros y resúmenes en audio de libros, en castellano.
+- [Mujeres Arriba](https://mujeresarriba.fm): serie de audio biográfica para una audiencia femenina, con títulos curados.
+- [LingoMovies](https://lingomovies.vercel.app): aprender inglés con películas y conversar con una profesora de IA sobre lo que se vio.
+- [LingoGol](https://lingogol.vercel.app): aprender inglés con noticias de fútbol y un profesor de IA.
+- OwlLab: la fábrica del estudio para construir verticales VAS nuevas a pedido de una operadora.
+
+Otra obra del estudio: [ARGUS](https://www.argusvas.com), agentes que supervisan redes VAS para detectar fraude, abuso e incumplimiento.
+
+## Modelo de trabajo con operadoras
+
+- Cobro por suscripción en factura o saldo (carrier billing / DCB), sin tarjeta ni tienda de apps.
+- Plazo de lanzamiento declarado en el portafolio: entre 14 y 21 días según la obra.
+- Los datos de abonados, retención e ingreso se miden en un piloto con la operadora antes de proyectar.
+- Condiciones comerciales por operadora en el portafolio privado.
+
+## Contacto
+
+- Correo: manuel@owlai.studio
+- Portafolio y demo: https://vasp.owlai.studio

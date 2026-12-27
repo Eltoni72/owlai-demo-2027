@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="dark" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#0a0404" stop-opacity="0.92"/>
+      <stop offset="0.5" stop-color="#1a0a0a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#1a0a0a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0a0404"/>
+  <g>
+    <image href="/images/viralica/dos-viudas.jpg" x="0" y="-60" width="400" height="640" preserveAspectRatio="xMidYMid slice"/>
+    <image href="/images/viralica/dulcenovelas.jpg" x="400" y="-60" width="400" height="640" preserveAspectRatio="xMidYMid slice"/>
+    <image href="/images/viralica/el-amor-no-deberia.jpg" x="800" y="-60" width="400" height="640" preserveAspectRatio="xMidYMid slice"/>
+    <image href="/images/viralica/sin-espejos.jpg" x="1200" y="-60" width="400" height="640" preserveAspectRatio="xMidYMid slice"/>
+    <image href="/images/viralica/no-le-abras.jpg" x="0" y="500" width="800" height="560" preserveAspectRatio="xMidYMid slice"/>
+    <image href="/images/viralica/secreto-enemigo.jpg" x="800" y="500" width="800" height="560" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+  <rect width="1600" height="1000" fill="url(#dark)"/>
+  <g font-family="'Instrument Serif', Georgia, serif" font-style="italic" fill="#f5f1ea">
+    <text x="80" y="920" font-size="96" font-weight="400">Viralica</text>
+    <text x="80" y="965" font-size="22" font-style="normal" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="3" opacity="0.65">MICRO-NOVELAS VERTICALES · 24 EPISODIOS</text>
+  </g>
+</svg>
